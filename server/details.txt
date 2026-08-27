@@ -1,0 +1,6 @@
+Database User Credentials 
+Username : manishiweerasekara_db_user
+Password : zyBxSzBtYmQ7hLgE
+
+Connection String:
+mongodb+srv://manishiweerasekara_db_user:zyBxSzBtYmQ7hLgE@cluster0.p8ykjix.mongodb.net/?appName=Cluster0
